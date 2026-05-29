@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper  
+  PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"  
+  "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+<mapper namespace="包名+类名">
+    <select id="对应你写的方法的方法名" resultType="返回值类型，一般是自定义类去接收">
+        select
+        <where>
+            <if test="xxx!=null">
+            and xxx=xxx
+            </if>
+            <if test="xxxxx">
+                and xxx in <foreach collection="" item="" separator=""
+            </if>
+        </where>
+        order by  desc
+    </select>
+</mapper>
